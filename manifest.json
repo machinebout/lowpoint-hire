@@ -1,0 +1,10 @@
+{
+  "id": "lowpoint-hire",
+  "name": "Lowpoint Hire",
+  "version": "1.0.0",
+  "minAppVersion": "1.5.0",
+  "description": "See what a new hire really costs, the revenue needed to cover it, when it pays back and how much cash you need to carry it, with what if scenarios.",
+  "author": "Machine Bout",
+  "authorUrl": "https://github.com/machinebout",
+  "isDesktopOnly": false
+}
